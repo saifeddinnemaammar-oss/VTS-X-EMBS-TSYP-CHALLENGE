@@ -1,0 +1,2 @@
+seizure_lock_eps_rate_pct,fail_silent_abstention_rate_pct,secoc_valid_acceptance_pct,secoc_replay_rejection_pct,secoc_tamper_rejection_pct,secoc_unauthorized_id_rejection_pct,secoc_gateway_latency_us_mean,secoc_gateway_latency_us_p95
+100.0,100.0,100.0,100.0,100.0,100.0,6.344499999999999,12.214999999999986

@@ -1,0 +1,19 @@
+\begin{table*}[t]
+\centering
+\caption{Head-to-Head Evaluation on Held-Out Test Split and Adversarial Safety Suite (CABINGUARD-ADI)}
+\label{tab:cabinguard_ablation}
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Approach} & \textbf{Macro F1} & \textbf{ECE} & \textbf{Brier} & \textbf{Lead (s)} & \textbf{Nom/Dist MRM (\%)} & \textbf{Conflict MRM (\%)} & \textbf{CPU p95 (ms)} \\
+\midrule
+Deterministic Clinical Rule Fusion & 1.000 & 0.187 & 0.238 & 4.97 & 0.0 & 0.0 & 4.18 \\
+Logistic Regression (Ungated) & 1.000 & 0.006 & 0.005 & 4.76 & 100.0 & 0.0 & 6.21 \\
+Logistic Regression (Safety-FSM Gated) & 1.000 & 0.006 & 0.005 & 4.67 & 75.0 & 0.0 & 5.65 \\
+HistGradientBoosting (Ungated) & 1.000 & 0.019 & 0.019 & 5.00 & 25.0 & 0.0 & 74.65 \\
+HistGradientBoosting (Safety-FSM Gated) & 1.000 & 0.019 & 0.019 & 5.00 & 0.0 & 0.0 & 65.89 \\
+Compact MLP (64,32) (Ungated) & 1.000 & 0.001 & 0.000 & 4.21 & 100.0 & 100.0 & 5.93 \\
+Compact MLP (64,32) (Safety-FSM Gated) & 1.000 & 0.001 & 0.000 & 1.77 & 100.0 & 0.0 & 6.31 \\
+Hybrid Fusion (Clinical + LOGREG + FSM) & 1.000 & 0.172 & 0.063 & 4.83 & 0.0 & 0.0 & 4.57 \\
+\bottomrule
+\end{tabular}
+\end{table*}

@@ -1,0 +1,140 @@
+{
+  "hardware": {
+    "python_version": "3.14.3",
+    "os": "Windows 11",
+    "cpu_count_logical": 8,
+    "cpu_count_physical": 4,
+    "ram_gb": 14.88,
+    "disk_free_gb": 5.89,
+    "torch_version": "2.14.1+cu130",
+    "cuda_available": true,
+    "cuda_version": "13.0",
+    "gpu_count": 1,
+    "gpus": [
+      {
+        "index": 0,
+        "name": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+        "vram_gb": 4.29,
+        "compute_capability": "8.6"
+      }
+    ]
+  },
+  "signal_conditioning": {
+    "n_trials": 25,
+    "snr_before_db_mean": -7.19767734815727,
+    "snr_after_db_mean": 8.609354363158687,
+    "snr_gain_db_mean": 15.807031711315954,
+    "hr_mae_before_bpm": 3.9056700307043752,
+    "hr_mae_after_bpm": 0.6997168961273471
+  },
+  "calibration_impact": {
+    "n_nominal_episodes": 12,
+    "uncalibrated_false_alarm_pct": 100.0,
+    "calibrated_false_alarm_pct": 69.39814814814817,
+    "relative_false_alarm_reduction_pct": 30.601851851851837
+  },
+  "detection": {
+    "n_episodes": 20,
+    "accuracy": 0.95,
+    "balanced_accuracy": 0.95,
+    "macro_f1": 0.9492063492063492,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "NOMINAL",
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1_score": 0.8571428571428571,
+        "support": 4
+      },
+      {
+        "class_id": 1,
+        "class_name": "SYNCOPE",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 4
+      },
+      {
+        "class_id": 2,
+        "class_name": "SEIZURE",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 4
+      },
+      {
+        "class_id": 3,
+        "class_name": "COGNITIVE_AUTONOMIC",
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "support": 4
+      },
+      {
+        "class_id": 4,
+        "class_name": "DISTRACTOR",
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1_score": 0.8888888888888888,
+        "support": 4
+      }
+    ],
+    "confusion_matrix": [
+      [
+        3,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4
+      ]
+    ],
+    "prodromal_lead_time_s_mean": 3.488888888888889,
+    "acute_detection_latency_ms_mean": 377.7777777777779,
+    "unintended_mrm_braking_rate_pct": 0.0,
+    "epu_latency_ms": {
+      "mean": 2.396663069444444,
+      "median": 2.06785,
+      "p95": 4.65576,
+      "p99": 7.429977000000006
+    }
+  },
+  "safety_and_security": {
+    "seizure_lock_eps_rate_pct": 100.0,
+    "fail_silent_abstention_rate_pct": 100.0,
+    "secoc_valid_acceptance_pct": 100.0,
+    "secoc_replay_rejection_pct": 100.0,
+    "secoc_tamper_rejection_pct": 100.0,
+    "secoc_unauthorized_id_rejection_pct": 100.0,
+    "secoc_gateway_latency_us_mean": 6.344499999999999,
+    "secoc_gateway_latency_us_p95": 12.214999999999986
+  }
+}

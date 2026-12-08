@@ -1,0 +1,37 @@
+# Data directories — never commit raw data
+data/raw/
+data/interim/
+data/processed/
+data/features/
+data/synthetic/
+outputs/checkpoints/
+outputs/logs/
+
+# Model artifacts
+*.pt
+*.pth
+*.onnx
+
+# Secrets
+.env
+kaggle.json
+*.kaggle
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.eggs/
+dist/
+build/
+*.egg-info/
+.pytest_cache/
+*.log
+
+# Notebooks
+notebooks/.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+

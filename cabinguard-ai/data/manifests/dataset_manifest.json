@@ -1,0 +1,192 @@
+{
+  "seed": 42,
+  "download_status": {
+    "hf_driver": "SKIPPED_LOCAL_EXISTS",
+    "ala_mahlak": "SKIPPED_LOCAL_EXISTS",
+    "radar_vitals": "SKIPPED_LOCAL_EXISTS",
+    "adl": "SKIPPED_LOCAL_EXISTS",
+    "adms": "SKIPPED_LOCAL_EXISTS"
+  },
+  "canonical_features": [
+    "head_pitch",
+    "head_roll",
+    "head_velocity",
+    "wrist_velocity",
+    "eye_closure",
+    "perclos",
+    "gaze_stability",
+    "yawn_probability",
+    "cop_y",
+    "lumbar_contact",
+    "quadrant_entropy",
+    "heart_rate",
+    "respiratory_rate",
+    "ibi_variability",
+    "bcg_quality",
+    "steering_torque",
+    "steering_torque_rate",
+    "source_availability",
+    "conflict_flag"
+  ],
+  "scenario_classes": {
+    "0": "NOMINAL",
+    "1": "SYNCOPE",
+    "2": "SEIZURE",
+    "3": "COGNITIVE_AUTONOMIC",
+    "4": "DISTRACTOR"
+  },
+  "real_interim_count": 12,
+  "synthetic_episode_count": 60,
+  "split_counts": {
+    "train": 40,
+    "test": 10,
+    "val": 10
+  },
+  "class_counts": {
+    "NOMINAL": 12,
+    "SYNCOPE": 12,
+    "SEIZURE": 12,
+    "COGNITIVE_AUTONOMIC": 12,
+    "DISTRACTOR": 12
+  },
+  "splits_csv_sha256": "798a8445deca05ba111e77c707f2bf2c6915f6067805a356e1a289f292d92cda",
+  "inspection_reports": {
+    "hf_driver": {
+      "dataset_id": "hf_driver",
+      "hf_repo": "bigamma/In_Cabin_Behavior_Driver_safe_drive",
+      "cabinguard_role": "visual_baseline",
+      "status": "AVAILABLE",
+      "local_path": "data\\raw\\hf_driver",
+      "file_count": 14,
+      "size_mb": 23.1,
+      "modalities": [
+        "video (expected)"
+      ],
+      "subjects": "NOT_AVAILABLE",
+      "labels": "NOT_AVAILABLE",
+      "class_counts": {},
+      "notes": "Access may be gated. Set HF_TOKEN. Inspect labels before assigning meaning.",
+      "unsupported_claims": [
+        "Do NOT assume medical labels without verification."
+      ],
+      "possible_cabinguard_use": [
+        "seated in-cabin geometry",
+        "visual driver behavior baseline"
+      ],
+      "file_extensions": {
+        ".mp4": 6,
+        "": 1,
+        ".tag": 1,
+        ".metadata": 6
+      }
+    },
+    "ala_mahlak": {
+      "dataset_id": "ala_mahlak",
+      "kaggle_dataset": "abdoreldeeb/driver-monitoring-system-dataset",
+      "cabinguard_role": "visual_monitoring_baseline",
+      "local_path": "data\\raw\\ala_mahlak",
+      "status": "AVAILABLE",
+      "file_count": 28133,
+      "size_mb": 2100.09,
+      "modalities": [
+        "image"
+      ],
+      "subjects": "NOT_AVAILABLE",
+      "labels": "NOT_AVAILABLE",
+      "class_counts": {},
+      "notes": "Inspect labels before assigning behavioral meaning. Do not infer from name.",
+      "unsupported_claims": [
+        "Labels unverified. Do not assign medical meaning without inspection."
+      ],
+      "file_extensions": {
+        ".jpg": 28133
+      },
+      "directory_names": [
+        "Looking Away",
+        "Safe Driving",
+        "Using Phone",
+        "Yawning"
+      ]
+    },
+    "radar_vitals": {
+      "dataset_id": "radar_vitals",
+      "kaggle_dataset": "cybersimar08/radar-based-vital-sign-monitoring",
+      "role_warning": "CRITICAL: cardiorespiratory signal processing ONLY. Does NOT contain driver incapacitation events.",
+      "local_path": "data\\raw\\radar_vitals",
+      "status": "AVAILABLE",
+      "file_count": 2,
+      "size_mb": 15.46,
+      "signal_sampling_frequency": "NOT_AVAILABLE",
+      "supported_use": [
+        "heart rate extraction experiments",
+        "respiratory rate experiments",
+        "BCG/SCG signal processing pipeline testing"
+      ],
+      "unsupported_claims": [
+        "Cannot validate driver incapacitation detection",
+        "Cannot validate syncope/seizure scenarios"
+      ],
+      "file_extensions": {
+        ".csv": 2
+      },
+      "sample_columns": [
+        "Time",
+        "RESP"
+      ]
+    },
+    "adl": {
+      "dataset_id": "adl",
+      "kaggle_dataset": "mocasbu/adl-dataset",
+      "cabinguard_role": "TO_BE_DETERMINED_AFTER_INSPECTION",
+      "local_path": "data\\raw\\adl",
+      "status": "AVAILABLE",
+      "file_count": 6,
+      "size_mb": 32.26,
+      "modalities": [
+        "tabular"
+      ],
+      "labels": "NOT_AVAILABLE",
+      "class_counts": {},
+      "notes": "Do not assume contents. Inspect file structure and labels first.",
+      "file_extensions": {
+        ".txt": 6
+      },
+      "directory_names": [
+        "SB-16204S",
+        "SB-18354X"
+      ]
+    },
+    "adms": {
+      "dataset_id": "adms",
+      "kaggle_dataset": "smartcity12/adms-dataset",
+      "cabinguard_role": "visual_distractor_confounders",
+      "local_path": "data\\raw\\adms",
+      "status": "AVAILABLE",
+      "expected_classes": [
+        "seatbelt",
+        "eye_closure",
+        "smoking",
+        "mobile_phone_use",
+        "yawning"
+      ],
+      "verified_classes": [],
+      "file_count": 6,
+      "size_mb": 0.2,
+      "notes": "Use verified classes only. Never convert to medical diagnoses.",
+      "unsupported_claims": [
+        "Eye closure != loss of consciousness",
+        "Yawning != seizure prodrome",
+        "Labels cannot be directly interpreted as medical diagnoses"
+      ],
+      "file_extensions": {
+        ".jpg": 6
+      },
+      "directory_names": [
+        "images"
+      ],
+      "modalities": [
+        "image"
+      ]
+    }
+  }
+}
